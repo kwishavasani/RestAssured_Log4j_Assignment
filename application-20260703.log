@@ -1,0 +1,5 @@
+2026-07-03 13:00:45.157 [main] DEBUG com.log4j.simplilearn.testdemo - This is a debug level Log
+2026-07-03 13:00:45.158 [main] INFO  com.log4j.simplilearn.testdemo - This is an info level Log
+2026-07-03 13:00:45.158 [main] WARN  com.log4j.simplilearn.testdemo - This is a warn level Log
+2026-07-03 13:00:45.158 [main] ERROR com.log4j.simplilearn.testdemo - This is an error level Log
+2026-07-03 13:00:45.158 [main] FATAL com.log4j.simplilearn.testdemo - This is a fatal level Log
